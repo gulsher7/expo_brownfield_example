@@ -1,0 +1,5 @@
+# Git LFS tracking for large binary xcframeworks
+artifacts/hermesvm.xcframework/**  filter=lfs diff=lfs merge=lfs -text
+artifacts/MyBrownfieldTarget.xcframework/**  filter=lfs diff=lfs merge=lfs -text
+NativeiOS/NativeiOS/hermesvm.xcframework/**  filter=lfs diff=lfs merge=lfs -text
+NativeiOS/NativeiOS/MyBrownfieldTarget.xcframework/**  filter=lfs diff=lfs merge=lfs -text
